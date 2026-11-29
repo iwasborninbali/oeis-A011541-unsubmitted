@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A011541](https://oeis.org/A011541), remark on Pavlov's conjecture vs the bound 101^3*a(6): **candidate** (2026-11-13: repository built (core c6)). Certificate: complete.
+- [A011541](https://oeis.org/A011541), remark on Pavlov's conjecture vs the bound 101^3*a(6): **not-for-oeis** (2026-11-29: 29 Nov 2026: closed without an edit. A remark on a parenthetical, the calculation predates us, and it could enter only as comment text. Alex's word of 29 Nov 2026 on comment-level edits; the guide agrees for this record). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
