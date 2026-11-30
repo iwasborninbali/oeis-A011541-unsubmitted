@@ -1,7 +1,7 @@
 # OEIS A011541: correction to the seventh-bound remark (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 29 Nov 2026).
+**OEIS status: not submitted** (lab registry, 30 Nov 2026).
 
 - [A011541](https://oeis.org/A011541), remark on Pavlov's conjecture vs the bound 101^3*a(6): **not-for-oeis** (2026-11-29: 29 Nov 2026: closed without an edit. A remark on a parenthetical, the calculation predates us, and it could enter only as comment text. Alex's word of 29 Nov 2026 on comment-level edits; the guide agrees for this record). Certificate: complete.
 
